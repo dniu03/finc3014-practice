@@ -3,7 +3,8 @@
 *Trading alias:* MoneyMaker
 ## Markets I want to trade this semester
 - US large-cap equities
-- an instrument you have never traded>
+- an instrument you have never traded
+- another market
 ## One market story that hooked me
 Some story with **bold text**
 
