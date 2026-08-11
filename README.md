@@ -8,4 +8,4 @@
 ## One market story that hooked me
 Some story with **bold text**
 
-[My GitHub profile](https://github.com/<your-username>)
+[My GitHub profile](https://github.com/dniu03)
